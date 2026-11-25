@@ -168,6 +168,7 @@ A chronological record of selected professional projects and contributions.
 
 | No. | Project Name | Employer | Industry / Domain | Platform | Role | Year |
 | --- | --- | --- | --- | --- | --- | --- |
+| 72 | Narada Group, Narada CRM, Narada Certification | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2025–2026 |
 | 71 | Groundworks | Photon | Construction, Home Services, Enterprise CMS | WordPress VIP, WordPress, WordPress Multisite, PHP | Technical Lead / Solution Architect | 2025–2026 |
 | 70 | Confidential, Removed on request | Photon | Automotive Services, eCommerce, Customer Experience | Shopify Plus, WooCommerce, Shopify | Platform Solution Architect | 2025–2026 |
 | 69 | WP Coredo Events Management Plugin | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
