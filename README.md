@@ -168,17 +168,17 @@
 
 Selected professional projects grouped by designation.
 
-## Architect (14)
+## Solution Architect (14)
 
 | Project Name | Employer | Industry / Domain | Platform | Role | Year |
 | --- | --- | --- | --- | --- | --- |
 | Narada Group | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
 | Narada CRM | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
 | Narada Certification | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
-| Nordify Gadgets | Narada | E-commerce | Salesforce B2B Commerce | Architect | — |
-| Sunbeam | Narada | Oil & Gas | Salesforce [**Energy & Utilities**](https://www.salesforce.com/in/energy-utilities/) | Architect | — |
-| Her Cart | Narada | E-commerce | Shopify | Architect | — |
-| Nanso | Narada | E-commerce | Shopify | Architect | — |
+| Nordify Gadgets | Narada | E-commerce | Salesforce B2B Commerce | Solution Architect | — |
+| Sunbeam | Narada | Oil & Gas | Salesforce Energy & Utilities | Solution Architect | — |
+| Her Cart | Narada | E-commerce | Shopify | Solution Architect | — |
+| Nanso | Narada | E-commerce | Shopify | Solution Architect | — |
 | Confidential, Removed on request | Photon | Automotive Services, eCommerce, Customer Experience | Shopify Plus, WooCommerce, Shopify | Platform Solution Architect | 2025–2026 |
 | WP Coredo Events Management Plugin | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
 | Product 'stock update' subscription | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
