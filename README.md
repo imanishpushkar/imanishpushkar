@@ -3,7 +3,9 @@
     <tr>
         <td colspan="2" align="center">
             <h2>Manish Pushkar</h2>
-            <p><strong>CMS Architect & Lead Developer — WordPress, Drupal, Magento, Sitecore & Shopify</strong></p>
+            <p><strong>Senior Developer | Technical Lead | Solution Architect</strong></p>
+            <p>HTML, CSS, Bootstrap, JS, Next, React, PHP, WordPress VIP, WooCommerce, Drupal, Magento/ Adobe Commerce, Shopify Plus, Salesforce b2b, Headless CMS, Zoho, Hubspot, GIT, JIRA, Confluence</p>
+            <p>KR Puram, Bengaluru, KA, India | <a href="mailto:iammanishpushkar@gmail.com">iammanishpushkar@gmail.com</a></p>
             <p>I design scalable, API-first web platforms using WordPress, Contentful, Drupal, Sitecore and modern architectures. </p>
             <p><strong>Trusted since 2012 • 70<sup>+</sup> projects delivered worldwide</strong></p>
             <p><a href="https://linkedin.com/in/manish-pushkar">LinkedIn</a></p>
@@ -45,6 +47,7 @@
             <ul>
                 <li><strong>CMS:</strong> WordPress, WordPress VIP, Drupal, Contentful, Sitecore</li>
                 <li><strong>Commerce:</strong> WooCommerce, Shopify, Shopify Plus, Magento, OpenCart (B2B/ B2C, ERP (SAP), PIM & API Driven Integrations) </li>
+                <li><strong>CRM platforms:</strong> Salesforce and Zoho customization and solution architecture</li>
                 <li><strong>Architecture:</strong> Headless CMS, API-first systems, scalable content modeling</li>
                 <li><strong>Development:</strong> PHP, JavaScript (ES6+), REST APIs, MySQL</li>
             </ul>
@@ -163,83 +166,111 @@
 
 # Selected Project Portfolio
 
+Selected professional projects grouped by designation.
 
-A chronological record of selected professional projects and contributions.
+## Architect (14)
 
-| No. | Project Name | Employer | Industry / Domain | Platform | Role | Year |
-| --- | --- | --- | --- | --- | --- | --- |
-| 72 | Narada Group, Narada CRM, Narada Certification | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2025–2026 |
-| 71 | Groundworks | Photon | Construction, Home Services, Enterprise CMS | WordPress VIP, WordPress, WordPress Multisite, PHP | Technical Lead / Solution Architect | 2025–2026 |
-| 70 | Confidential, Removed on request | Photon | Automotive Services, eCommerce, Customer Experience | Shopify Plus, WooCommerce, Shopify | Platform Solution Architect | 2025–2026 |
-| 69 | WP Coredo Events Management Plugin | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
-| 68 | Product 'stock update' subscription | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
-| 67 | Solita Automated Product Importer | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
-| 66 | SYNKAA Automated Media Importer | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
-| 65 | Prego Booking | Coredo OY | Restaurants | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 64 | Prego Group | Coredo OY | Restaurants | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 63 | Puuni | Coredo OY | Environmental impact partner | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
-| 62 | Heinon Tukku Oy | Coredo OY | Food & Beverages | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
-| 61 | Freia Life | Coredo OY | Digital Service, personal Wellness | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
-| 60 | Erkkeri | Coredo OY | Real Estate | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
-| 59 | Enjoy Dr_nk | Coredo OY | Product | WooCommerce, WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 58 | SAAS | Coredo OY | Product | WooCommerce, WordPress, PHP | WordPress/ WooCommerce Website Development/ Maintenance | 2022–2025 |
-| 57 | Alertum | Coredo OY | Training | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
-| 56 | Hogfors | Coredo OY | Product | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 55 | Lehtipiste | Coredo OY | Marketing | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 54 | Kaivosvastuu | Coredo OY | Mining, Exploration | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
-| 53 | Taylor & Francis | Tricon Infotech | Education | WordPress, PHP | WordPress Website Development/ Maintenance | 2021–2022 |
-| 52 | Adobe XD Newsletters | Adobe | Marketing | HTML • CSS • Visual Studio Code • Jira • Confluence | HTML Newsletter Developer | 2020–2021 |
-| 51 | Adobe Marketing Scripts Manager WordPress Plugin | Adobe | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2020–2021 |
-| 50 | Adobe Google reCAPTCHA v3 Integrator WordPress Plugin | Adobe | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2020–2021 |
-| 49 | Adobe Brackets | Adobe | Code Editor, Product, Blog | WordPress, PHP | WordPress Website Development/ Maintenance | 2020–2021 |
-| 48 | Adobe XD Ideas | Adobe | Digital Media, Product, Blog | WordPress, PHP | WordPress Website Development/ Maintenance | 2020–2021 |
-| 47 | FHL Bank | Opteamix | Banking Services | Contentful, Drupal | Website Development/ Maintenance | 2018–2019 |
-| 46 | Maximus | Opteamix | IT | HTML • CSS3 • Bootstrap 4 • JavaScript • Git • Visual Studio Code | Website Development/ Maintenance | 2018–2019 |
-| 45 | My Car & Bike | Opteamix | IT | WordPress, PHP | WordPress Website Development/ Maintenance | 2018–2019 |
-| 44 | Opteamix | Opteamix | IT | WordPress, PHP | WordPress Website Development/ Maintenance | 2018–2019 |
-| 43 | Contentful Admin Panel | Magnetyz | CMS Migration & Editor Management, API Management | Contentful, PHP | Contentful Backend Development | 2016–2018 |
-| 42 | Disable Gutenberg WordPress Plugin | Magnetyz | CMS Migration & Editor Management, WordPress Plugin Development | WordPress, PHP | WordPress Plugin Development | 2016–2018 |
-| 41 | Presidency University | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 40 | HTML Landing Page Development | Magnetyz | Marketing | HTML5 | HTML Newsletter Development | 2016–2018 |
-| 39 | Marketo Newsletter Development | Magnetyz | Marketing | HTML • CSS | HTML Newsletter Development | 2016–2018 |
-| 38 | Presidency School Banashankari (PSBSK) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 37 | Presidency School Yelahanka (PSBN) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 36 | Presidency School Kasturi Nagar (PSBE) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 35 | Presidency School Bilekahalli (PSBS) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 34 | Presidency School Mangalore (PSMNG) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 33 | St. Paul's English School JP Nagar (SPES) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 32 | Presidency School RT Nagar (PSRTN) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 31 | Presidency School Nandini Layout (PSNLO) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 30 | Venkat International School | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 29 | Venus International School | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 28 | Archius | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 27 | Rapid Corp India | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 26 | Valfar | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 25 | Kalika Group | Magnetyz | Education, Agriculture | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 24 | Reem | Magnetyz | Food & Beverage | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 23 | Inter Digital | Magnetyz | IT, solutions, performance marketing & AI automation agency | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 22 | Hyfah | Magnetyz | Cosmetics | WordPress, PHP | WordPress Website Development from scratch | 2016–2018 |
-| 21 | Savoury | Magnetyz | Food & Beverage | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
-| 20 | Corcoran Solicitors | Brandstard | Solicitors | WordPress, HTML5 | WordPress Website Development/ Maintenance | 2016 |
-| 19 | Pratham Developers | Brandstard | Real Estate | WordPress, HTML5 | WordPress Website Maintenance | 2016 |
-| 18 | Alankruthi | Brandstard | Jewellery Store, eCommerce, Online Shop | Magento, HTML5 | Magento Website Development from Theme Customization | 2016 |
-| 17 | Shaadi ki Biryani | Brandstard | Food & Beverage | WooCommerce, WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
-| 16 | YFF Foreign Policy | Brandstard | International Relations | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
-| 15 | Vivansaa | Brandstard | Real Estate | WordPress, HTML5 | WordPress Website Maintenance | 2016 |
-| 14 | Brandstard | Brandstard | IT, Digital Services | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
-| 13 | Pocket College | Prakyath Applications | Education | PHP, HTML5 | Website Application Maintenance | 2014–2015 |
-| 12 | My Kannada Classics | Prakyath Applications | Entertainment | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
-| 11 | Latest Trailerz | Prakyath Applications | Entertainment | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
-| 10 | Prakyath Group | Prakyath Applications | IT & Real Estate | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
-| 9 | Prakyath Edifice | Prakyath Applications | Real Estate | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2014–2015 |
-| 8 | School Management System Web Application | Quaarc Solutions | Education | Asp.Net, HTML5 | Website Application Maintenance | 2013–2014 |
-| 7 | RR Wedding and Events | Quaarc Solutions | Event Organizers and Planners | PHP, HTML5 | WordPress Website Development from Theme Customization | 2013–2014 |
-| 6 | SunWood Business Apartments | Quaarc Solutions | Business Apartments | HTML5 | HTML Website Development from PSD | 2013–2014 |
-| 5 | Adamma | Quaarc Solutions | Background Verification | PHP, HTML5 | PHP Website Development from PSD | 2013–2014 |
-| 4 | Teachers Academy Website | Quaarc Solutions | Education | Asp.Net, HTML5 | Website Maintenance | 2013–2014 |
-| 3 | Teachers English Academy Website | Quaarc Solutions | Education | PHP, HTML5 | PHP Website Development from PSD | 2013–2014 |
-| 2 | Quaarc Solutions Official Website | Quaarc Solutions | IT Services | HTML4/5 • CSS3 • OS Class UI • Git • Visual Studio | Website Maintenance | 2013–2014 |
-| 1 | Sony Official Website | Sony | Entertainment | HTML4/5 • CSS3 • JavaScript • Table Layout • Notepad++ • Atom | Website Maintenance | 2013 |
+| Project Name | Employer | Industry / Domain | Platform | Role | Year |
+| --- | --- | --- | --- | --- | --- |
+| Narada Group | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
+| Narada CRM | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
+| Narada Certification | Narada Group | Custom CRM | PHP | Technical Lead / Solution Architect | 2026 |
+| Nordify Gadgets | Narada | E-commerce | Salesforce B2B Commerce | Architect | — |
+| Sunbeam | Narada | Oil & Gas | Salesforce [**Energy & Utilities**](https://www.salesforce.com/in/energy-utilities/) | Architect | — |
+| Her Cart | Narada | E-commerce | Shopify | Architect | — |
+| Nanso | Narada | E-commerce | Shopify | Architect | — |
+| Confidential, Removed on request | Photon | Automotive Services, eCommerce, Customer Experience | Shopify Plus, WooCommerce, Shopify | Platform Solution Architect | 2025–2026 |
+| WP Coredo Events Management Plugin | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
+| Product 'stock update' subscription | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
+| Solita Automated Product Importer | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
+| SYNKAA Automated Media Importer | Coredo OY | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2022–2025 |
+| Lehtipiste | Coredo OY | Marketing | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+| Kaivosvastuu | Coredo OY | Mining, Exploration | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+
+## Lead Developer (13)
+
+| Project Name | Employer | Industry / Domain | Platform | Role | Year |
+| --- | --- | --- | --- | --- | --- |
+| DCE Global | DCE Global | Chartered Structural & Infrastructure Engineers | WordPress, PHP | Lead Developer | 2026 |
+| Groundworks | Photon | Construction, Home Services, Enterprise CMS | WordPress VIP, WordPress, WordPress Multisite, PHP | Technical Lead / Solution Architect | 2025–2026 |
+| Prego Booking | Coredo OY | Restaurants | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+| Prego Group | Coredo OY | Restaurants | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+| Puuni | Coredo OY | Environmental impact partner | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
+| Heinon Tukku Oy | Coredo OY | Food & Beverages | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
+| Freia Life | Coredo OY | Digital Service, personal Wellness | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
+| Erkkeri | Coredo OY | Real Estate | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
+| Enjoy Dr_nk | Coredo OY | Product | WooCommerce, WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+| SAAS | Coredo OY | Product | WooCommerce, WordPress, PHP | WordPress/ WooCommerce Website Development/ Maintenance | 2022–2025 |
+| Alertum | Coredo OY | Training | WordPress, PHP | WordPress Website Maintenance | 2022–2025 |
+| Hogfors | Coredo OY | Product | WordPress, PHP | WordPress Website Development/ Maintenance | 2022–2025 |
+| Taylor & Francis | Tricon Infotech | Education | WordPress, PHP | WordPress Website Development/ Maintenance | 2021–2022 |
+
+## Senior Developer (9)
+
+| Project Name | Employer | Industry / Domain | Platform | Role | Year |
+| --- | --- | --- | --- | --- | --- |
+| Adobe XD Newsletters | Adobe | Marketing | HTML • CSS • Visual Studio Code • Jira • Confluence | HTML Newsletter Developer | 2020–2021 |
+| Adobe Marketing Scripts Manager WordPress Plugin | Adobe | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2020–2021 |
+| Adobe Google reCAPTCHA v3 Integrator WordPress Plugin | Adobe | WordPress Plugin | WordPress, PHP | WordPress Plugin Development/ Maintenance | 2020–2021 |
+| Adobe Brackets | Adobe | Code Editor, Product, Blog | WordPress, PHP | WordPress Website Development/ Maintenance | 2020–2021 |
+| Adobe XD Ideas | Adobe | Digital Media, Product, Blog | WordPress, PHP | WordPress Website Development/ Maintenance | 2020–2021 |
+| FHL Bank | Opteamix | Banking Services | Contentful, Drupal | Website Development/ Maintenance | 2018–2019 |
+| Maximus | Opteamix | IT | HTML • CSS3 • Bootstrap 4 • JavaScript • Git • Visual Studio Code | Website Development/ Maintenance | 2018–2019 |
+| My Car & Bike | Opteamix | IT | WordPress, PHP | WordPress Website Development/ Maintenance | 2018–2019 |
+| Opteamix | Opteamix | IT | WordPress, PHP | WordPress Website Development/ Maintenance | 2018–2019 |
+
+## Developer (42)
+
+| Project Name | Employer | Industry / Domain | Platform | Role | Year |
+| --- | --- | --- | --- | --- | --- |
+| Contentful Admin Panel | Magnetyz | CMS Migration & Editor Management, API Management | Contentful, PHP | Contentful Backend Development | 2016–2018 |
+| Disable Gutenberg WordPress Plugin | Magnetyz | CMS Migration & Editor Management, WordPress Plugin Development | WordPress, PHP | WordPress Plugin Development | 2016–2018 |
+| Presidency University | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| HTML Landing Page Development | Magnetyz | Marketing | HTML5 | HTML Newsletter Development | 2016–2018 |
+| Marketo Newsletter Development | Magnetyz | Marketing | HTML • CSS | HTML Newsletter Development | 2016–2018 |
+| Presidency School Banashankari (PSBSK) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School Yelahanka (PSBN) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School Kasturi Nagar (PSBE) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School Bilekahalli (PSBS) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School Mangalore (PSMNG) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| St. Paul's English School JP Nagar (SPES) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School RT Nagar (PSRTN) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Presidency School Nandini Layout (PSNLO) | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Venkat International School | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Venus International School | Magnetyz | Education | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Archius | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Rapid Corp India | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Valfar | Magnetyz | Architectural studio | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Kalika Group | Magnetyz | Education, Agriculture | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Reem | Magnetyz | Food & Beverage | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Inter Digital | Magnetyz | IT, solutions, performance marketing & AI automation agency | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Hyfah | Magnetyz | Cosmetics | WordPress, PHP | WordPress Website Development from scratch | 2016–2018 |
+| Savoury | Magnetyz | Food & Beverage | WordPress, PHP | WordPress Website Maintenance | 2016–2018 |
+| Corcoran Solicitors | Brandstard | Solicitors | WordPress, HTML5 | WordPress Website Development/ Maintenance | 2016 |
+| Pratham Developers | Brandstard | Real Estate | WordPress, HTML5 | WordPress Website Maintenance | 2016 |
+| Alankruthi | Brandstard | Jewellery Store, eCommerce, Online Shop | Magento, HTML5 | Magento Website Development from Theme Customization | 2016 |
+| Shaadi ki Biryani | Brandstard | Food & Beverage | WooCommerce, WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
+| YFF Foreign Policy | Brandstard | International Relations | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
+| Vivansaa | Brandstard | Real Estate | WordPress, HTML5 | WordPress Website Maintenance | 2016 |
+| Brandstard | Brandstard | IT, Digital Services | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2016 |
+| Pocket College | Prakyath Applications | Education | PHP, HTML5 | Website Application Maintenance | 2014–2015 |
+| My Kannada Classics | Prakyath Applications | Entertainment | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
+| Latest Trailerz | Prakyath Applications | Entertainment | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
+| Prakyath Group | Prakyath Applications | IT & Real Estate | WordPress, HTML5 | WordPress Website Development from scratch | 2014–2015 |
+| Prakyath Edifice | Prakyath Applications | Real Estate | WordPress, HTML5 | WordPress Website Development from Theme Customization | 2014–2015 |
+| School Management System Web Application | Quaarc Solutions | Education | Asp.Net, HTML5 | Website Application Maintenance | 2013–2014 |
+| RR Wedding and Events | Quaarc Solutions | Event Organizers and Planners | PHP, HTML5 | WordPress Website Development from Theme Customization | 2013–2014 |
+| SunWood Business Apartments | Quaarc Solutions | Business Apartments | HTML5 | HTML Website Development from PSD | 2013–2014 |
+| Adamma | Quaarc Solutions | Background Verification | PHP, HTML5 | PHP Website Development from PSD | 2013–2014 |
+| Teachers Academy Website | Quaarc Solutions | Education | Asp.Net, HTML5 | Website Maintenance | 2013–2014 |
+| Teachers English Academy Website | Quaarc Solutions | Education | PHP, HTML5 | PHP Website Development from PSD | 2013–2014 |
+| Quaarc Solutions Official Website | Quaarc Solutions | IT Services | HTML4/5 • CSS3 • OS Class UI • Git • Visual Studio | Website Maintenance | 2013–2014 |
+
+## Intern (1)
+
+| Project Name | Employer | Industry / Domain | Platform | Role | Year |
+| --- | --- | --- | --- | --- | --- |
+| Sony Official Website | Sony | Entertainment | HTML4/5 • CSS3 • JavaScript • Table Layout • Notepad++ • Atom | Website Maintenance | 2013 |
 
 ---
 
