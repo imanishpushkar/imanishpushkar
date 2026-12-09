@@ -6,7 +6,7 @@
             <p><strong>CMS Architect & Lead Developer — WordPress, Drupal, Magento, Sitecore & Shopify</strong></p>
             <p>I design scalable, API-first web platforms using WordPress, Contentful, Drupal, Sitecore and modern architectures. </p>
             <p><strong>Trusted since 2012 • 70<sup>+</sup> projects delivered worldwide</strong></p>
-            <p><a href="https://linkedin.com/in/manish-pushkar">LinkedIn</a> • <a href="https://behance.net/manishpushkar">Behance</a></p>
+            <p><a href="https://linkedin.com/in/manish-pushkar">LinkedIn</a></p>
         </td>
     </tr>
     <tr>
